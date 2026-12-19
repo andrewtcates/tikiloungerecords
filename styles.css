@@ -129,6 +129,7 @@ button:focus-visible {
   width: 54px;
   height: 54px;
   flex: 0 0 auto;
+  object-fit: contain;
 }
 
 /* ---------- NAV ---------- */
@@ -320,6 +321,7 @@ button:focus-visible {
   height: 31%;
   transform: translate(-50%, -50%);
   z-index: 2;
+  object-fit: contain;
 }
 .vinyl .side,
 .vinyl .rpm {

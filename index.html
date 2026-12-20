@@ -3,6 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JS6CVJZJ6F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JS6CVJZJ6F');
+  </script>
   <title>Tiki Lounge Records — Hawaiian Lounge &amp; Exotica</title>
   <meta name="description" content="Tiki Lounge Records is a boutique Hawaiian record label for warm-voiced lounge, moonlit exotica, and island Christmas music. Flagship artist James A. Lilikoi.">
   <meta name="theme-color" content="#160F0B">
@@ -21,29 +29,98 @@
   <meta property="og:description" content="Island songs for the slow hours of the evening. Boutique Hawaiian lounge, moonlit exotica, and island Christmas music from James A. Lilikoi.">
   <meta property="og:url" content="https://tikiloungerecords.com/">
   <meta property="og:image" content="https://tikiloungerecords.com/assets/img/og-greatest-hits.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Greatest Hits (A Lifetime of Aloha) album cover from Tiki Lounge Records">
   <meta property="og:locale" content="en_US">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Tiki Lounge Records — Hawaiian Lounge &amp; Exotica">
-  <meta name="twitter:description" content="Island songs for the slow hours of the evening.">
+  <meta name="twitter:description" content="Tiki Lounge Records is a boutique Hawaiian record label for warm-voiced lounge, moonlit exotica, and island Christmas music. Flagship artist James A. Lilikoi.">
   <meta name="twitter:image" content="https://tikiloungerecords.com/assets/img/og-greatest-hits.jpg">
+  <meta name="twitter:image:alt" content="Greatest Hits (A Lifetime of Aloha) album cover from Tiki Lounge Records">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "MusicGroup",
-    "name": "Tiki Lounge Records",
-    "url": "https://tikiloungerecords.com/",
-    "email": "hello@tikiloungerecords.com",
-    "genre": ["Hawaiian lounge", "Exotica", "Island Christmas"],
-    "foundingDate": "2026",
-    "member": {
-      "@type": "Person",
-      "name": "James A. Lilikoi",
-      "url": "https://jamesalilikoi.com"
-    }
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://tikiloungerecords.com/#website",
+        "url": "https://tikiloungerecords.com/",
+        "name": "Tiki Lounge Records",
+        "description": "Tiki Lounge Records is a boutique Hawaiian record label for warm-voiced lounge, moonlit exotica, and island Christmas music. Flagship artist James A. Lilikoi.",
+        "publisher": { "@id": "https://tikiloungerecords.com/#organization" },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://tikiloungerecords.com/#organization",
+        "name": "Tiki Lounge Records",
+        "url": "https://tikiloungerecords.com/",
+        "logo": "https://tikiloungerecords.com/assets/img/tlr-anthurium-crest-256.png",
+        "description": "Tiki Lounge Records is a boutique Hawaiian record label for warm-voiced lounge, moonlit exotica, and island Christmas music. Flagship artist James A. Lilikoi.",
+        "email": "hello@tikiloungerecords.com",
+        "sameAs": [
+          "https://www.youtube.com/@jamesalilikoimusic",
+          "https://www.instagram.com/jamesalilikoimusic/",
+          "https://www.tiktok.com/@tiki.lounge.recor",
+          "https://music.apple.com/us/artist/james-a-lilikoi/6824689618",
+          "https://open.spotify.com/artist/40tfUqIK0pjw94eYQGMes6",
+          "https://www.deezer.com/us/artist/432232882"
+        ]
+      },
+      {
+        "@type": "MusicGroup",
+        "@id": "https://jamesalilikoi.com/#artist",
+        "name": "James A. Lilikoi",
+        "url": "https://jamesalilikoi.com/",
+        "genre": ["Hawaiian lounge", "Exotica", "Island Christmas"],
+        "recordLabel": { "@id": "https://tikiloungerecords.com/#organization" },
+        "sameAs": [
+          "https://www.youtube.com/@jamesalilikoimusic",
+          "https://www.instagram.com/jamesalilikoimusic/",
+          "https://music.apple.com/us/artist/james-a-lilikoi/6824689618",
+          "https://open.spotify.com/artist/40tfUqIK0pjw94eYQGMes6",
+          "https://www.deezer.com/us/artist/432232882"
+        ]
+      },
+      {
+        "@type": "MusicAlbum",
+        "@id": "https://tikiloungerecords.com/#tlr-002",
+        "name": "Greatest Hits (A Lifetime of Aloha)",
+        "albumProductionType": "https://schema.org/CompilationAlbum",
+        "albumReleaseType": "https://schema.org/AlbumRelease",
+        "datePublished": "2026-12-07",
+        "numTracks": 12,
+        "image": "https://tikiloungerecords.com/assets/img/greatest-hits-cover-1400.jpg",
+        "byArtist": { "@id": "https://jamesalilikoi.com/#artist" },
+        "recordLabel": { "@id": "https://tikiloungerecords.com/#organization" },
+        "sameAs": [
+          "https://music.apple.com/us/album/greatest-hits-a-lifetime-of-aloha/6844180154",
+          "https://open.spotify.com/album/0PYhrSYGDa1VZnWeWmvXUo",
+          "https://www.deezer.com/album/1164463102"
+        ]
+      },
+      {
+        "@type": "MusicAlbum",
+        "@id": "https://tikiloungerecords.com/#tlr-001",
+        "name": "It’s a Lilikoi Christmas",
+        "albumProductionType": "https://schema.org/StudioAlbum",
+        "albumReleaseType": "https://schema.org/AlbumRelease",
+        "datePublished": "2026-12-07",
+        "numTracks": 11,
+        "image": "https://tikiloungerecords.com/assets/img/christmas-cover-1400.jpg",
+        "byArtist": { "@id": "https://jamesalilikoi.com/#artist" },
+        "recordLabel": { "@id": "https://tikiloungerecords.com/#organization" },
+        "sameAs": [
+          "https://music.apple.com/us/album/its-a-lilikoi-christmas/6844149457",
+          "https://open.spotify.com/album/6lxkfKY5HakZcIDfZLEJOu",
+          "https://www.deezer.com/album/1164422452"
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -84,7 +161,7 @@
             <span class="ln"></span>
             <span class="eyebrow">A Boutique Hawaiian Record Label</span>
           </div>
-          <h1>Island songs<br>for the <em>slow hours</em><br>of the evening.</h1>
+          <h1><span class="sr-only">Tiki Lounge Records — </span>Island songs<br>for the <em>slow hours</em><br>of the evening.</h1>
           <p class="lede">Tiki Lounge Records is home to warm-voiced Hawaiian lounge music, moonlit exotica, and island Christmas music — made for candlelit rooms, sunset lanais, and long, unhurried nights.</p>
           <div class="actions">
             <a class="btn solid" href="#releases">Explore the Catalog</a>
@@ -372,6 +449,7 @@
           <h4>Artists</h4>
           <ul>
             <li><a href="https://jamesalilikoi.com" target="_blank" rel="noopener noreferrer">James A. Lilikoi</a></li>
+            <li><a href="https://jamesalilikoi.com/merch.html" target="_blank" rel="noopener noreferrer">The Island Shop</a></li>
             <li><a href="https://www.youtube.com/@jamesalilikoimusic" target="_blank" rel="noopener noreferrer">YouTube · @jamesalilikoimusic</a></li>
             <li><a href="https://www.instagram.com/jamesalilikoimusic/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
             <li><a href="https://www.tiktok.com/@tiki.lounge.recor" target="_blank" rel="noopener noreferrer">TikTok</a></li>

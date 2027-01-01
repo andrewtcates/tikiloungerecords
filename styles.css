@@ -59,7 +59,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   border: 0;
 }
 
-#releases, #artists, #story, #press { scroll-margin-top: 112px; }
+#releases, #artists, #keely, #story, #press { scroll-margin-top: 112px; }
 
 .wrap {
   width: min(1280px, calc(100% - 80px));
@@ -613,6 +613,10 @@ button:focus-visible {
   color: var(--gold);
 }
 .artist .actions { margin-top: 42px; display: flex; flex-wrap: wrap; gap: 16px; }
+.artist .artist-next {
+  padding-top: 88px;
+  border-top: 1px solid rgba(217, 155, 56, 0.28);
+}
 
 /* ---------- STORY ---------- */
 .story {
@@ -1034,6 +1038,7 @@ footer .about {
   .story,
   .press { padding: 72px 0; }
   .artist .wrap { padding: 72px 0; }
+  .artist .artist-next { padding-top: 56px; }
   .grid,
   .cards3,
   .pillars,
